@@ -1,0 +1,14 @@
+{
+  "name": "claude-json-extraction-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Defensive TypeScript validation of Claude-generated support ticket JSON.",
+  "scripts": {
+    "test": "tsx src/test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

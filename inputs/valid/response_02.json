@@ -1,0 +1,6 @@
+{
+  "category": "billing",
+  "priority": "high",
+  "customer": "Priya",
+  "summary": "Charged twice for order ORD1002; customer requests a check of the duplicate payment and a refund."
+}
